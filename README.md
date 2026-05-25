@@ -32,3 +32,7 @@ Open `http://localhost:8501` to view the app!
 - **Backend:** FastAPI
 - **Frontend:** Streamlit
 - **Data Prep:** Pandas & scikit-learn (StandardScaler)
+
+<img width="1899" height="923" alt="Screenshot 2026-05-25 221124" src="https://github.com/user-attachments/assets/a3483f28-543b-4d9a-8f3f-7b1483c32102" />
+<img width="1901" height="926" alt="Screenshot 2026-05-25 221137" src="https://github.com/user-attachments/assets/b1add3b1-8fef-48f9-ab3d-307d91b76424" />
+
